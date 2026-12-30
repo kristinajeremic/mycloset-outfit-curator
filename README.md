@@ -1,45 +1,108 @@
-# Mycloset Outfit Curator
+# MyCloset – Your Digital Wardrobe
 
-Copy my existing project MyCloset (018af43a-6153-420d-9c55-21db4b7081be) into this new project.
+## Opis projekta
 
-Preserve the original design, layout, images, typography, colors, pages, navigation and all existing features as closely as possible. Do not redesign the application or modify the original project.
+MyCloset je responzivna web aplikacija namenjena organizovanju
+lične garderobe i kreiranju odevnih kombinacija.
 
-IMPORTANT: Use the external Supabase project MyCloset that I have already selected.
+Ideja projekta je da korisnicima omogući jednostavan pregled
+odeće koju poseduju, lakše planiranje odevnih kombinacija
+i bolju organizaciju garderobe na jednom mestu.
 
-- Do not enable or use Lovable Cloud.
-- Use Supabase Database.
-- Use Supabase Authentication with email and password.
-- Use Supabase Storage for private clothing images.
-- Recreate the wardrobe_items, outfits and outfit_items tables.
-- Enable Row Level Security and ensure users can access only their own data.
-- Preserve all wardrobe and outfit management functionality, including adding, editing, deleting, searching, filtering and viewing clothing items.
-- Preserve the responsive design.
+## Funkcionalnosti aplikacije
 
-The original project must remain untouched. Existing user accounts and test data do not need to be migrated.
+- Registracija i prijava korisnika
+- Odjava korisnika
+- Resetovanje lozinke
+- Dodavanje novih komada odeće
+- Dodavanje fotografija odeće
+- Pregled garderobe
+- Izmena i brisanje komada odeće
+- Pretraga i filtriranje prema kategorijama
+- Kreiranje, pregled i brisanje odevnih kombinacija
+- Trajno čuvanje podataka u bazi
+- Responzivan dizajn
 
-Verify that the application uses my external Supabase project before implementing the backend.
+## Korišćene tehnologije
 
-Prioritize reusing the existing application over generating new designs or unnecessary features. Keep credit consumption as low as possible.
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- TanStack Router
+- Supabase
+- Lovable
+- GitHub
 
-This project was built with [Lovable](https://lovable.dev).
+## Supabase integracija
 
-**Live app**: https://mycloset-outfit-curator.lovable.app
+Aplikacija je povezana sa eksternim Supabase projektom.
 
-## Build with Lovable
+Supabase se koristi za:
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/740fc638-69f8-4b00-8cd3-3cb303ae9144).
+- Authentication – registraciju i prijavu korisnika
+- Database – čuvanje podataka o garderobi i kombinacijama
+- Storage – čuvanje fotografija odeće
+- Row Level Security (RLS) – zaštitu korisničkih podataka
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+Baza podataka sadrži tri tabele:
 
-## Development
+- wardrobe_items
+- outfits
+- outfit_items
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+Fotografije se čuvaju u privatnom storage bucket-u
+pod nazivom clothing-images.
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+Pravila pristupa su podešena tako da korisnici mogu
+pristupati samo sopstvenim podacima.
+
+## Dizajn aplikacije
+
+Dizajn aplikacije je minimalistički i elegantan,
+sa neutralnim bojama, jednostavnom navigacijom
+i preglednim prikazom sadržaja.
+
+Aplikacija je prilagođena desktop računarima,
+tabletima i mobilnim telefonima.
+
+## Korišćenje AI alata
+
+Prilikom izrade projekta korišćeni su sledeći AI alati:
+
+- Lovable – generisanje aplikacije, dizajna i funkcionalnosti
+- ChatGPT – pomoć pri definisanju zahteva, pisanju promptova,
+  povezivanju Supabase-a, testiranju i dokumentovanju projekta
+
+Aplikacija je nakon generisanja testirana, a funkcionalnosti
+su proverene kroz korisnički interfejs i Supabase Dashboard.
+
+## Pokretanje projekta
+
+Za lokalno pokretanje projekta potrebno je imati
+instaliran Node.js i npm.
+
+Instalacija zavisnosti:
+
+npm install
+
+Pokretanje aplikacije:
+
 npm run dev
-```
+
+Za lokalni rad potrebno je podesiti odgovarajuće
+Supabase environment varijable.
+
+## Linkovi
+
+Objavljena aplikacija:
+https://mycloset-outfit-curator.lovable.app
+
+GitHub repozitorijum:
+https://github.com/jeremickristina539-ship-it/mycloset-outfit-curator
+
+## Autor
+
+Kristina Jeremic
+
+ITAcademy, 2026.
