@@ -28,3 +28,12 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Technical decisions
+
+- Routing uses TanStack Router, not React Router, because the app runs on TanStack Start.
+- The backend is the owner's external Supabase project, never Lovable Cloud, because the owner chose it.
+- Sign-in uses Supabase Auth in the browser; `src/hooks/use-auth.tsx` holds the only auth listener, so pages never disagree about the session.
+- Private pages live under `src/routes/_authenticated/` with `ssr: false`, because the session is stored in the browser.
+- Wardrobe data is read in the browser (`src/lib/*-data.ts`), because row-level security enforces ownership there.
+- `wardrobe_items.image_url` stores a private bucket path, never a public URL, because images are shown through short-lived signed URLs.

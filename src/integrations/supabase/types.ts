@@ -14,13 +14,114 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      outfit_items: {
+        Row: {
+          outfit_id: string
+          wardrobe_item_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          outfit_id: string
+          wardrobe_item_id: string
+        }
+        Update: {
+          outfit_id?: string
+          wardrobe_item_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "outfit_items_outfit_id_fkey"
+            columns: ["outfit_id"]
+            isOneToOne: false
+            referencedRelation: "outfits"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "outfit_items_wardrobe_item_id_fkey"
+            columns: ["wardrobe_item_id"]
+            isOneToOne: false
+            referencedRelation: "wardrobe_items"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      outfits: {
+        Row: {
+          created_at: string
+          description: string | null
+          id: string
+          name: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          description?: string | null
+          id?: string
+          name: string
+          user_id?: string
+        }
+        Update: {
+          created_at?: string
+          description?: string | null
+          id?: string
+          name?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      wardrobe_items: {
+        Row: {
+          brand: string
+          category: string
+          color: string
+          created_at: string
+          id: string
+          image_url: string
+          name: string
+          notes: string | null
+          season: string
+          size: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          brand: string
+          category: string
+          color: string
+          created_at?: string
+          id?: string
+          image_url: string
+          name: string
+          notes?: string | null
+          season: string
+          size: string
+          user_id?: string
+        }
+        Update: {
+          brand?: string
+          category?: string
+          color?: string
+          created_at?: string
+          id?: string
+          image_url?: string
+          name?: string
+          notes?: string | null
+          season?: string
+          size?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
     }
     Functions: {
-      [_ in never]: never
+      create_outfit: {
+        Args: { p_description: string; p_item_ids: string[]; p_name: string }
+        Returns: string
+      }
     }
     Enums: {
       [_ in never]: never
