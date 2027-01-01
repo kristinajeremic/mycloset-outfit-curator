@@ -128,8 +128,17 @@ tablets and mobile devices.
 
 ## 📸 Screenshots
 
-Application previews are available in the
-[screenshots folder](./screenshots).
+<p align="center">
+  <img src="./screenshots/Screenshot%202026-12-30%20181559.png" width="48%" alt="MyCloset preview 1">
+  <img src="./screenshots/Screenshot%202026-12-30%20181637.png" width="48%" alt="MyCloset preview 2">
+</p>
+
+<p align="center">
+  <img src="./screenshots/Screenshot%202026-12-30%20181659.png" width="48%" alt="MyCloset preview 3">
+  <img src="./screenshots/Screenshot%202026-12-30%20181748.png" width="48%" alt="MyCloset preview 4">
+</p>
+
+[View all application screenshots](./screenshots)
 
 ---
 
