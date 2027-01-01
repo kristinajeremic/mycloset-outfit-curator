@@ -1,108 +1,254 @@
-# MyCloset – Your Digital Wardrobe
 
-## Opis projekta
+<div align="center">
 
-MyCloset je responzivna web aplikacija namenjena organizovanju
-lične garderobe i kreiranju odevnih kombinacija.
+# MyCloset – Outfit Curator
 
-Ideja projekta je da korisnicima omogući jednostavan pregled
-odeće koju poseduju, lakše planiranje odevnih kombinacija
-i bolju organizaciju garderobe na jednom mestu.
+### Your digital wardrobe. Your personal style.
 
-## Funkcionalnosti aplikacije
+A modern web application for organizing your wardrobe,
+creating outfits and simplifying everyday styling.
 
-- Registracija i prijava korisnika
-- Odjava korisnika
-- Resetovanje lozinke
-- Dodavanje novih komada odeće
-- Dodavanje fotografija odeće
-- Pregled garderobe
-- Izmena i brisanje komada odeće
-- Pretraga i filtriranje prema kategorijama
-- Kreiranje, pregled i brisanje odevnih kombinacija
-- Trajno čuvanje podataka u bazi
-- Responzivan dizajn
+![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-## Korišćene tehnologije
+[Live Demo](https://mycloset-outfit-curator.lovable.app)
 
-- React
-- TypeScript
-- Vite
-- Tailwind CSS
-- TanStack Router
-- Supabase
-- Lovable
-- GitHub
+</div>
 
-## Supabase integracija
+---
 
-Aplikacija je povezana sa eksternim Supabase projektom.
+## 🌷 Project Overview
 
-Supabase se koristi za:
+MyCloset is a responsive digital wardrobe application designed
+to help users organize their clothing, discover outfit
+combinations and manage their personal style in one place.
 
-- Authentication – registraciju i prijavu korisnika
-- Database – čuvanje podataka o garderobi i kombinacijama
-- Storage – čuvanje fotografija odeće
-- Row Level Security (RLS) – zaštitu korisničkih podataka
+The project combines a minimalist fashion-inspired interface
+with user authentication, persistent data storage and
+personal wardrobe management.
 
-Baza podataka sadrži tri tabele:
+It was developed as part of the ITAcademy Frontend
+Development program.
 
-- wardrobe_items
-- outfits
-- outfit_items
+---
 
-Fotografije se čuvaju u privatnom storage bucket-u
-pod nazivom clothing-images.
+## ✨ Features
 
-Pravila pristupa su podešena tako da korisnici mogu
-pristupati samo sopstvenim podacima.
+### User Authentication
 
-## Dizajn aplikacije
+- User registration and login
+- User logout
+- Password reset
+- Personalized user accounts
 
-Dizajn aplikacije je minimalistički i elegantan,
-sa neutralnim bojama, jednostavnom navigacijom
-i preglednim prikazom sadržaja.
+### Wardrobe Management
 
-Aplikacija je prilagođena desktop računarima,
-tabletima i mobilnim telefonima.
+- Add new clothing items
+- Upload clothing images
+- Browse personal wardrobe
+- Edit and delete clothing items
+- Search and filter items by category
 
-## Korišćenje AI alata
+### Outfit Management
 
-Prilikom izrade projekta korišćeni su sledeći AI alati:
+- Create personalized outfits
+- View saved outfit combinations
+- Delete outfits
+- Store wardrobe and outfit data in a database
 
-- Lovable – generisanje aplikacije, dizajna i funkcionalnosti
-- ChatGPT – pomoć pri definisanju zahteva, pisanju promptova,
-  povezivanju Supabase-a, testiranju i dokumentovanju projekta
+### User Experience
 
-Aplikacija je nakon generisanja testirana, a funkcionalnosti
-su proverene kroz korisnički interfejs i Supabase Dashboard.
+- Responsive design
+- Minimalist and elegant interface
+- Intuitive navigation
+- Consistent visual styling
 
-## Pokretanje projekta
+---
 
-Za lokalno pokretanje projekta potrebno je imati
-instaliran Node.js i npm.
+## 🛠️ Tech Stack
 
-Instalacija zavisnosti:
+| Technology | Purpose |
+|---|---|
+| React 19 | User interface |
+| TypeScript | Type-safe development |
+| Vite | Development and build tooling |
+| Tailwind CSS 4 | Styling and responsive design |
+| TanStack Router | Application navigation |
+| TanStack Start | Application framework |
+| Supabase | Backend services |
+| Lovable | AI-assisted application development |
+| Git & GitHub | Version control |
 
+---
+
+## 🔐 Authentication & Security
+
+MyCloset uses an external Supabase project for backend
+functionality.
+
+### Supabase Authentication
+
+Handles user registration, login, logout and password reset.
+
+### Supabase Database
+
+The application uses three main database tables:
+
+- `wardrobe_items`
+- `outfits`
+- `outfit_items`
+
+### Supabase Storage
+
+Clothing images are stored in a private storage bucket
+named `clothing-images`.
+
+### Row Level Security (RLS)
+
+Row Level Security policies are configured to restrict
+access to each user's own wardrobe items, outfits
+and associated data.
+
+---
+
+## 🎨 Design & User Experience
+
+The visual design is inspired by modern fashion platforms.
+
+The application features a neutral color palette,
+clean typography, consistent spacing and simple navigation.
+
+The interface is designed to adapt to desktop computers,
+tablets and mobile devices.
+
+---
+
+## 📸 Screenshots
+
+Application previews are available in the
+[screenshots folder](./screenshots).
+
+---
+
+## 📁 Project Structure
+
+```text
+mycloset-outfit-curator/
+├── public/
+├── screenshots/
+├── src/
+├── supabase/
+├── .env.example
+├── .gitignore
+├── package.json
+├── README.md
+├── tsconfig.json
+└── vite.config.ts
+```
+
+- `public/` – Public application assets
+- `screenshots/` – Application previews
+- `src/` – Application source code
+- `supabase/` – Supabase configuration and database resources
+- `.env.example` – Example environment configuration
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- A Supabase project
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/kristinajeremic/mycloset-outfit-curator.git
+```
+
+### 2. Open the project directory
+
+```bash
+cd mycloset-outfit-curator
+```
+
+### 3. Install dependencies
+
+```bash
 npm install
+```
 
-Pokretanje aplikacije:
+### 4. Configure environment variables
 
+Create a local `.env` file using `.env.example` as a template.
+
+Replace the example values with your own Supabase project
+configuration.
+
+Configure the required database tables, authentication,
+storage bucket and Row Level Security policies in Supabase.
+
+### 5. Start the development server
+
+```bash
 npm run dev
+```
 
-Za lokalni rad potrebno je podesiti odgovarajuće
-Supabase environment varijable.
+Open the local URL displayed in the terminal.
 
-## Linkovi
+### Additional commands
 
-Objavljena aplikacija:
-https://mycloset-outfit-curator.lovable.app
+```bash
+npm run build
+npm run lint
+npm run test
+```
 
-GitHub repozitorijum:
-https://github.com/jeremickristina539-ship-it/mycloset-outfit-curator
+---
 
-## Autor
+## 🤖 AI-Assisted Development
 
-Kristina Jeremic
+This project was developed with the assistance of AI tools:
 
-ITAcademy, 2026.
+- **Lovable** – Application generation, interface design
+  and functionality implementation.
+- **ChatGPT** – Assistance with requirements, prompt writing,
+  Supabase integration, testing and documentation.
+
+The generated application was reviewed and tested through
+the user interface and Supabase Dashboard.
+
+---
+
+## 🌱 Future Improvements
+
+- Favorite outfit collections
+- Seasonal wardrobe organization
+- Outfit planning calendar
+- Personalized outfit recommendations
+- Dark mode support
+
+---
+
+## 👩🏻‍💻 Author
+
+**Kristina Jeremić**
+
+Frontend Development Student at ITAcademy.
+
+[GitHub Profile](https://github.com/kristinajeremic)
+
+---
+
+<div align="center">
+
+Made with creativity, curiosity and a love for fashion. 🤍
+
+MyCloset © 2026
+
+</div>
